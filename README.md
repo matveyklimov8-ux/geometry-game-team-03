@@ -67,7 +67,7 @@ Matvei Dvoretskii
 |------|-----------------|
 | Matvei Dvoretskii (A) | `matveyklimov8-ux` |
 | Mykhailo Pohrebniak (B) | `ProTheObbiest` |
-| Tymofii Paripa (C) | Pending confirmation |
+| Tymofii Paripa (C) | `L3nTa` |
 
 ## Development Workflow
 
