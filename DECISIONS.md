@@ -7,8 +7,8 @@ Team 03
 ## Individual repositories
 
 - Student A — Matvei Dvoretskii — https://github.com/matveyklimov8-ux/geometry-game
-- Student B — Mykhailo Pohrebniak — Mission 01 repository URL pending confirmation.
-- Student C — Tymofii Paripa — Mission 01 repository URL pending confirmation.
+- Student B — Mykhailo Pohrebniak — https://github.com/ProTheObbiest/geometry-game
+- Student C — Tymofii Paripa — https://github.com/L3nTa/geometry-game
 
 ## Selected base project
 
