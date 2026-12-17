@@ -66,7 +66,7 @@ Matvei Dvoretskii
 | Name | GitHub username |
 |------|-----------------|
 | Matvei Dvoretskii (A) | `matveyklimov8-ux` |
-| Mykhailo Pohrebniak (B) | Pending confirmation |
+| Mykhailo Pohrebniak (B) | `ProTheObbiest` |
 | Tymofii Paripa (C) | Pending confirmation |
 
 ## Development Workflow
