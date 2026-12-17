@@ -23,11 +23,11 @@ A graphical user interface will be added using Python Turtle.
 
 Clone the repository:
 
-    git clone https://github.com/matveyklimov8-ux/geometry-game.git
+    git clone https://github.com/matveyklimov8-ux/geometry-game-team-03.git
 
 Open the project directory:
 
-    cd geometry-game
+    cd geometry-game-team-03
 
 Create a virtual environment:
 
@@ -60,3 +60,23 @@ Under development.
 ## Author
 
 Matvei Dvoretskii
+
+## Development Team
+
+| Name | GitHub username |
+|------|-----------------|
+| Matvei Dvoretskii (A) | `matveyklimov8-ux` |
+| Mykhailo Pohrebniak (B) | Pending confirmation |
+| Tymofii Paripa (C) | Pending confirmation |
+
+## Development Workflow
+
+1. Create a GitHub Issue.
+2. Assign a developer.
+3. Create a feature branch.
+4. Implement the functionality.
+5. Test the changes.
+6. Create a Pull Request.
+7. Perform Code Review.
+8. Verify CI results.
+9. Merge into main.
